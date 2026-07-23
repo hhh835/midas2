@@ -1,0 +1,2 @@
+export const DATABASE_FILE_PATH = 'DATABASE_FILE_PATH';
+

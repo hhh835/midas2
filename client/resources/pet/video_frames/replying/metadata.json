@@ -1,0 +1,28 @@
+{
+  "source": "res://resources/pet/videos/replying.mov",
+  "codec": "qtrle",
+  "pixelFormat": "argb",
+  "width": 480,
+  "height": 480,
+  "frameCount": 83,
+  "frameDuration": 0.03333333734939759,
+  "actualFrameCount": 67,
+  "frameHoldCounts": {
+    "1": 2,
+    "4": 2,
+    "9": 2,
+    "14": 2,
+    "21": 2,
+    "26": 2,
+    "31": 2,
+    "38": 2,
+    "43": 2,
+    "48": 2,
+    "55": 2,
+    "60": 2,
+    "65": 2,
+    "72": 2,
+    "77": 2,
+    "82": 2
+  }
+}

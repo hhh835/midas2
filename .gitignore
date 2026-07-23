@@ -1,0 +1,39 @@
+# Local secrets
+.env
+**/.env
+auth_session.json
+**/auth_session.json
+
+# Dependencies and virtual environments
+node_modules/
+**/node_modules/
+node_modules
+**/node_modules
+.venv/
+**/.venv/
+
+# Build and runtime output
+dist/
+**/dist/
+.data/
+**/.data/
+.runtime/
+**/.runtime/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# Godot local import/editor cache
+.godot/
+**/.godot/
+
+# OS and editor files
+.DS_Store
+*.swp
+*.tmp
+
+# Archives and local model artifacts
+*.tar.gz
+*.gguf
+*.safetensors
+*.bin

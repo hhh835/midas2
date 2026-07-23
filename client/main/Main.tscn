@@ -1,0 +1,28 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://main/Main.gd" id="1_main"]
+[ext_resource type="PackedScene" path="res://scenes/pet/DesktopPetRoot.tscn" id="2_pet"]
+[ext_resource type="PackedScene" path="res://scenes/chat/ChatPanel.tscn" id="3_chat"]
+[ext_resource type="PackedScene" path="res://scenes/weather/WeatherPanel.tscn" id="4_weather"]
+
+[node name="Main" type="Node"]
+script = ExtResource("1_main")
+
+[node name="PetWindow" type="Window" parent="."]
+title = "Desktop Pet"
+size = Vector2i(360, 360)
+visible = false
+transparent = true
+transparent_bg = true
+borderless = true
+always_on_top = true
+unresizable = true
+
+[node name="DesktopPetRoot" parent="PetWindow" instance=ExtResource("2_pet")]
+
+[node name="ChatPanel" parent="PetWindow" instance=ExtResource("3_chat")]
+
+[node name="WeatherPanel" parent="PetWindow" instance=ExtResource("4_weather")]
+
+[node name="PetContextMenu" type="PopupMenu" parent="PetWindow"]
+title = "MIDAS"

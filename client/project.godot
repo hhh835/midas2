@@ -1,0 +1,35 @@
+; Midas2 中期桌面悬浮宠物，窗口参数沿用主项目。
+config_version=5
+
+[application]
+
+config/name="Midas2 Midterm"
+run/main_scene="res://main/Main.tscn"
+config/use_custom_user_dir=true
+config/custom_user_dir_name="Midas2Midterm"
+config/features=PackedStringArray("4.6")
+boot_splash/bg_color=Color(0, 0, 0, 0)
+boot_splash/show_image=false
+
+[autoload]
+
+ApiClient="*res://autoload/ApiClient.gd"
+AppState="*res://autoload/AppState.gd"
+LocalStore="*res://autoload/LocalStore.gd"
+ChatSession="*res://autoload/ChatSession.gd"
+
+[display]
+
+window/size/resizable=false
+window/size/borderless=true
+window/size/transparent=true
+window/size/no_focus=true
+window/subwindows/embed_subwindows=false
+window/per_pixel_transparency/allowed=true
+window/per_pixel_transparency/enabled=true
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+environment/defaults/default_clear_color=Color(0, 0, 0, 0)
+viewport/transparent_background=true

@@ -1,0 +1,72 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scenes/weather/WeatherPanel.gd" id="1_weather"]
+
+[node name="WeatherPanel" type="Control"]
+visible = false
+offset_right = 480.0
+offset_bottom = 300.0
+script = ExtResource("1_weather")
+
+[node name="PanelContainer" type="PanelContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Margin" type="MarginContainer" parent="PanelContainer"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 14
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 16
+
+[node name="Content" type="VBoxContainer" parent="PanelContainer/Margin"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Header" type="HBoxContainer" parent="PanelContainer/Margin/Content"]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+
+[node name="TitleLabel" type="Label" parent="PanelContainer/Margin/Content/Header"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "实时天气"
+
+[node name="CloseButton" type="Button" parent="PanelContainer/Margin/Content/Header"]
+custom_minimum_size = Vector2(76, 38)
+layout_mode = 2
+text = "收起"
+
+[node name="Description" type="Label" parent="PanelContainer/Margin/Content"]
+layout_mode = 2
+text = "输入城市，调用 weather.current Skill。"
+
+[node name="InputRow" type="HBoxContainer" parent="PanelContainer/Margin/Content"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="LocationInput" type="LineEdit" parent="PanelContainer/Margin/Content/InputRow"]
+custom_minimum_size = Vector2(0, 38)
+layout_mode = 2
+size_flags_horizontal = 3
+placeholder_text = "例如：杭州"
+
+[node name="QueryButton" type="Button" parent="PanelContainer/Margin/Content/InputRow"]
+custom_minimum_size = Vector2(92, 38)
+layout_mode = 2
+text = "查询天气"
+
+[node name="ResultLabel" type="Label" parent="PanelContainer/Margin/Content"]
+custom_minimum_size = Vector2(0, 110)
+layout_mode = 2
+text = "尚未查询"
+autowrap_mode = 3

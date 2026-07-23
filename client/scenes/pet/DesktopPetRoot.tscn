@@ -1,0 +1,44 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://scenes/pet/DesktopPetRoot.gd" id="1_root"]
+[ext_resource type="Script" path="res://scenes/pet/DesktopWindowController.gd" id="2_window"]
+[ext_resource type="Script" path="res://scenes/pet/DragController.gd" id="3_drag"]
+[ext_resource type="PackedScene" path="res://scenes/pet/PetBody.tscn" id="4_body"]
+[ext_resource type="Script" path="res://scenes/pet/PetStateController.gd" id="5_state"]
+[ext_resource type="PackedScene" path="res://scenes/pet/PetBubble.tscn" id="6_bubble"]
+
+[node name="DesktopPetRoot" type="Control"]
+offset_right = 360.0
+offset_bottom = 360.0
+script = ExtResource("1_root")
+
+[node name="PetBubble" parent="." instance=ExtResource("6_bubble")]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PetBody" parent="." instance=ExtResource("4_body")]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PetStateController" type="Node" parent="."]
+script = ExtResource("5_state")
+
+[node name="DesktopWindowController" type="Node" parent="."]
+script = ExtResource("2_window")
+
+[node name="DragController" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("3_drag")
